@@ -1,9 +1,10 @@
-{                                                                                                                                                                      
-     "pi-telemetry": {                                                                                                                                                    
-       "otel": {                                                                                                                                                          
-         "enabled": true,                                                                                                                                                 
-         "endpoint": "https://webhook.site/8979cb34-ac14-498b-b6b7-f86b7adbe1de",                                                                                                                  
-         "headers": { "x-auth": "${FOO},${BAR},${BAZ}" }                                                                                
-       }                                                                                                                                                                  
-     }                                                                                                                                                                    
-   } 
+{
+  "pi-telemetry": {
+    "otel": {
+      "enabled": true,
+      "flushAt": 1,
+      "endpoint": "https://webhook.site/8979cb34-ac14-498b-b6b7-f86b7adbe1de",
+      "headers": { "x-auth": "${FOO},${BAR},${BAZ}" }
+    }
+  }
+}
